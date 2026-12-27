@@ -1,5 +1,11 @@
 # @thesvg/react
 
+## 4.1.12
+
+### Patch Changes
+
+- fix: use Google's official Antigravity marks ([#1843](https://github.com/glincker/thesvg/issues/1843))
+
 ## 4.1.11
 
 ### Patch Changes
